@@ -1,4 +1,4 @@
-<img width="2530" height="1336" alt="image" src="https://github.com/user-attachments/assets/9004be97-8bb5-40cb-bdb7-e513d6a844b3" /># Внешняя SEO-оптимизация сайта — Отчёт (Части 1–8)
+/># Внешняя SEO-оптимизация сайта — Отчёт (Части 1–8)
 
 ## Часть 1. Публикация сайта на GitHub Pages
 - Репозиторий: `laptop-repair-nsk`
