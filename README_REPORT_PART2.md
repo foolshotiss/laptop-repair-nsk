@@ -1,4 +1,4 @@
-# Внешняя SEO-оптимизация сайта — Отчёт (Части 1–8)
+<img width="2530" height="1336" alt="image" src="https://github.com/user-attachments/assets/9004be97-8bb5-40cb-bdb7-e513d6a844b3" /># Внешняя SEO-оптимизация сайта — Отчёт (Части 1–8)
 
 ## Часть 1. Публикация сайта на GitHub Pages
 - Репозиторий: `laptop-repair-nsk`
@@ -23,6 +23,8 @@
 | **Часовой пояс** | `(GMT+07:00) Новосибирск` |
 | **Валюта** | Рубль (`RUB`) |
 | **Enhanced Measurement** | Включено: `page_view`, `scroll`, `click` (исходящие), `file_download` |
+![Описание]
+<img width="2542" height="1229" alt="image" src="https://github.com/user-attachments/assets/0404ce2e-5357-419d-98cc-bfa347504a18" />
 
 ---
 
