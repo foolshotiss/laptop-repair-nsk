@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заявка на ремонт ноутбука — СибНоутСервис</title>
+    <meta name="description" content="Оставьте онлайн-заявку на ремонт ноутбука в Новосибирске или вызовите мастера на дом.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Analytics (gtag.js) — замените G-XXXXXXXXXX на ваш идентификатор потока данных -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Yandex.Metrika counter — замените XXXXXXXX на номер вашего счётчика -->
+    <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+
+      ym(XXXXXXXX, 'init', {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true,
+        ecommerce:"dataLayer"
+      });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/XXXXXXXX" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">СибНоутСервис</a>
+            <nav aria-label="Основная навигация">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="prices.html">Цены</a></li>
+                    <li><a href="order.html" class="active">Заявка</a></li>
+                    <li><a href="price-list.pdf" download>Прайс (PDF)</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+73835550199" class="phone-link">+7 (383) 555-01-99</a>
+        </div>
+    </header>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Оформить заявку на ремонт ноутбука</h1>
+                <p class="lead">Заполните форму ниже — мастер перезвонит в течение 10 минут для уточнения поломки и времени выезда.</p>
+                <div class="info-block form-card">
+                    <form id="orderForm" action="#" method="get" onsubmit="event.preventDefault(); document.getElementById('orderSuccess').hidden = false; if (typeof ym === 'function') { ym(0, 'reachGoal', 'order_submit'); }">
+                        <div class="form-group">
+                            <label for="clientName">Ваше имя</label>
+                            <input type="text" id="clientName" name="name" placeholder="Например, Анна" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientPhone">Телефон</label>
+                            <input type="tel" id="clientPhone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="deviceModel">Бренд и модель ноутбука</label>
+                            <input type="text" id="deviceModel" name="model" placeholder="Например, ASUS VivoBook 15">
+                        </div>
+                        <div class="form-group">
+                            <label for="issueDesc">Описание неисправности</label>
+                            <textarea id="issueDesc" name="issue" rows="4" placeholder="Не включается, греется, разбит экран..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    </form>
+                    <div id="orderSuccess" class="success-banner" hidden>
+                        Спасибо! Заявка отправлена (учебная демонстрация). Связаться напрямую можно по телефону <a href="tel:+73835550199">+7 (383) 555-01-99</a>.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Сервисный центр «СибНоутСервис» — ремонт ноутбуков в Новосибирске.</p>
+            <p>
+                <a href="mailto:info@sibnout-nsk.example">info@sibnout-nsk.example</a> ·
+                <a href="https://2gis.ru/novosibirsk" target="_blank" rel="noopener noreferrer">Мы на 2ГИС (внешняя ссылка)</a> ·
+                <a href="https://vk.com/" target="_blank" rel="noopener noreferrer">Группа ВКонтакте</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

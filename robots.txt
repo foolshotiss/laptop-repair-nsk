@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /temp/
 Disallow: /cache/
 
-Sitemap: https://foolshotiss.github.io/laptop-repair-nsk/
+Sitemap: https://<ваш-логин>.github.io/laptop-repair-nsk/sitemap.xml

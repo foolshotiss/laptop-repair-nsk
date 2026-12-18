@@ -1,0 +1,94 @@
+:root {
+    --color-bg: #0f172a;
+    --color-bg-alt: #1e293b;
+    --color-card: #1e293b;
+    --color-text: #f8fafc;
+    --color-muted: #cbd5e1;
+    --color-accent: #6366f1;
+    --color-accent-hover: #818cf8;
+    --color-border: #334155;
+    --radius: 0.75rem;
+    --container-width: 72rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+img { max-width: 100%; height: auto; display: block; border-radius: 0.5rem; }
+a { color: var(--color-accent-hover); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+.container { width: min(100% - 2rem, var(--container-width)); margin-inline: auto; }
+
+.site-header {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.logo { font-size: 1.25rem; font-weight: 700; color: var(--color-text); }
+.nav-list { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; gap: 1.25rem; }
+.nav-list a { color: var(--color-muted); font-size: 0.95rem; }
+.nav-list a.active { color: var(--color-text); font-weight: 600; border-bottom: 2px solid var(--color-accent); padding-bottom: 0.2rem; }
+.phone-link { font-weight: 600; color: var(--color-text); }
+
+.hero { padding: 3.5rem 0; }
+.hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem; align-items: center; }
+h1 { font-size: clamp(1.9rem, 3.5vw, 2.75rem); line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: clamp(1.35rem, 2.2vw, 1.85rem); margin: 0 0 1rem; }
+h3 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+.lead { font-size: 1.05rem; color: var(--color-muted); margin-bottom: 1.5rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.btn { display: inline-block; padding: 0.7rem 1.25rem; border-radius: 0.5rem; font-weight: 600; font-size: 0.95rem; border: none; cursor: pointer; }
+.btn-primary { background-color: var(--color-accent); color: #fff; }
+.btn-primary:hover { background-color: var(--color-accent-hover); text-decoration: none; }
+.btn-secondary { background-color: var(--color-card); border: 1px solid var(--color-border); color: var(--color-text); }
+.btn-outline { border: 1px solid var(--color-accent); color: var(--color-accent-hover); }
+
+.section { padding: 3rem 0; }
+.section-alt { background-color: var(--color-bg-alt); }
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.card, .info-block, .contacts-box {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+}
+.card img { margin-bottom: 1rem; }
+.price { font-size: 1.1rem; font-weight: 700; color: var(--color-accent-hover); }
+
+.price-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.price-table th, .price-table td { padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--color-border); text-align: left; }
+.price-table th { color: var(--color-muted); font-weight: 600; }
+
+.form-card { max-width: 36rem; }
+.form-group { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.form-group label { font-size: 0.95rem; color: var(--color-muted); }
+.form-group input, .form-group textarea {
+    padding: 0.65rem 0.85rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-size: 1rem;
+    font-family: inherit;
+}
+.success-banner {
+    margin-top: 1rem;
+    padding: 0.85rem 1rem;
+    border-radius: 0.5rem;
+    background-color: rgba(34, 197, 94, 0.15);
+    border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.site-footer { border-top: 1px solid var(--color-border); padding: 1.5rem 0; text-align: center; color: var(--color-muted); font-size: 0.9rem; }
+.footer-inner p { margin: 0.35rem 0; }
